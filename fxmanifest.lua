@@ -4,7 +4,7 @@ lua54 'yes'
 
 name 'kora_multijob'
 author 'Kora'
-version '0.2.2'
+version '1.0.0'
 description 'Saved multi-job roster for kora_core'
 
 dependency 'kora_theme'
