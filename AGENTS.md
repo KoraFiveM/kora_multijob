@@ -1,6 +1,6 @@
 # kora_multijob agent guide
 
-`kora_multijob` is a Kora resource that stores a saved multi-job roster per character (`kora_multijob_jobs`) and lets players pick their active `kora_core` job through a `kora_lib` NUI app (`/multijob`, key `J`). Layout: `fxmanifest.lua`, `config.lua` (options, registered with `Kora.config`), `schema.lua` (table definition), `server.lua` (storage, callbacks, commands, exports), `client.lua` (command, key mapping, app definition), `test/` (offline Lua tests), `tests/` (kora_qa feature files) and `web/` (unused React project).
+`kora_multijob` is a Kora resource that stores a saved multi-job roster per character (`kora_multijob_jobs`) and lets players pick their active `kora_core` job through a `kora_lib` NUI app (`/multijob`, key `J`). Layout: `fxmanifest.lua`, `config.lua` (options, registered with `Kora.config`), `schema.lua` (table definition), `server.lua` (storage, callbacks, commands, exports), `client.lua` (command, key mapping, app definition), `.workspace/test/` (offline Lua tests), `tests/` (kora_qa feature files) and `web/` (unused React project).
 
 ## Documentation
 
@@ -14,7 +14,7 @@ Docs rules: plain Markdown with `title`/`sidebar_position` front matter (no `id`
 
 ## Shared contribution standards
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before editing. Humans and agents follow
+Read [CONTRIBUTING.md](.github/CONTRIBUTING.md) before editing. Humans and agents follow
 the same Kora standards and self-contained local Lua checks. Preserve the domain
 constraints above and in module guides; record policy conflicts explicitly.
 

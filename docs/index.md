@@ -38,5 +38,5 @@ The release version is the `version` field in `fxmanifest.lua`.
 - `schema.lua`: table definition applied through `kora_sql`.
 - `server.lua`: roster storage, callbacks, commands, exports.
 - `client.lua`: command, key mapping and the NUI app definition.
-- `test/` offline Lua smoke tests, `tests/` kora_qa Gherkin scenarios.
+- `.workspace/test/` offline Lua smoke tests, `tests/` kora_qa Gherkin scenarios.
 - `web/`: a React project that the manifest does not load (see [User interface](./ui.md)).
