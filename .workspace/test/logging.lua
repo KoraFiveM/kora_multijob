@@ -1,6 +1,6 @@
--- Run from the resource root: lua test/logging.lua
+-- Run from the resource root: lua .workspace/test/logging.lua
 -- Schema setup failure must reach Kora.logging.error (event + error in fields), never print.
-local root = debug.getinfo(1, 'S').source:sub(2):match('(.*/)') .. '../'
+local root = debug.getinfo(1, 'S').source:sub(2):match('(.*/)') .. '../../'
 local calls = {}
 local function spy(level)
     return function(event, message, fields)
