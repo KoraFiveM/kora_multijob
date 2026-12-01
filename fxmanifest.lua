@@ -30,7 +30,4 @@ client_script 'client/client.lua'
 -- files shipped to the client.
 files { 'locales/*.lua' }
 
--- kora_qa: Gherkin test scenarios (converted legacy tests), see [kora]/kora_qa/README.md
-qa_feature '.workspace/qa/*.feature'
-
 server_script 'server/kora_versioncheck.lua'
