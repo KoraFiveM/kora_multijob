@@ -1,6 +1,6 @@
 # kora_multijob agent guide
 
-`kora_multijob` is a Kora resource that stores a saved multi-job roster per character (`kora_multijob_jobs`) and lets players pick their active `kora_core` job through a `kora_lib` NUI app (`/multijob`, key `J`). Layout: `fxmanifest.lua`, `config.lua` (options, registered with `Kora.config`), `schema.lua` (table definition), `server.lua` (storage, callbacks, commands, exports), `client.lua` (command, key mapping, app definition), `.workspace/test/` (offline Lua tests), `.workspace/qa/` (kora_qa feature files) and `web/` (unused React project).
+`kora_multijob` is a Kora resource that stores a saved multi-job roster per character (`kora_multijob_jobs`) and lets players pick their active `kora_core` job through a `kora_lib` NUI app (`/multijob`, key `J`). Layout: `fxmanifest.lua`, `config.lua` (options, registered with `Kora.config`), `schema.lua` (table definition), `server.lua` (storage, callbacks, commands, exports), `client.lua` (command, key mapping, app definition), `.workspace/test/` (offline Lua tests), `.workspace/qa/` (kora_qa feature files) and `web/` (unused React project). Release notes live in `.workspace/patchnotes.md` and `.workspace/CHANGELOG.md`; the version check is `server/kora_versioncheck.lua`.
 
 ## Documentation
 
