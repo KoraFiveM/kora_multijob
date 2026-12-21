@@ -116,14 +116,22 @@ local function appDefinition()
         onAction = function(actionId, context)
             local jobName = context and context.itemId
             local callback
-            if actionId == 'multijob:select' then callback = 'kora_multijob:server:selectJob'
-            elseif actionId == 'multijob:duty' then callback = 'kora_multijob:server:toggleDuty'
-            elseif actionId == 'multijob:quit' then callback = 'kora_multijob:server:quitJob'
-            else error('That roster action is no longer available.') end
+            if actionId == 'multijob:select' then
+                callback = 'kora_multijob:server:selectJob'
+            elseif actionId == 'multijob:duty' then
+                callback = 'kora_multijob:server:toggleDuty'
+            elseif actionId == 'multijob:quit' then
+                callback = 'kora_multijob:server:quitJob'
+            else
+                error('That roster action is no longer available.')
+            end
 
             local ok, result
-            if actionId == 'multijob:duty' then ok, result = Kora.callback.trigger(callback)
-            else ok, result = Kora.callback.trigger(callback, jobName) end
+            if actionId == 'multijob:duty' then
+                ok, result = Kora.callback.trigger(callback)
+            else
+                ok, result = Kora.callback.trigger(callback, jobName)
+            end
             if not ok or type(result) ~= 'table' then
                 local message = type(result) == 'string' and result or 'roster_change_declined'
                 return {
@@ -150,7 +158,9 @@ local function appDefinition()
 end
 
 local function openMenu()
-    if appActive then return end
+    if appActive then
+        return
+    end
     appActive = true
 
     CreateThread(function()
